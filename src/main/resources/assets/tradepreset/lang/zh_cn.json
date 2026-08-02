@@ -1,0 +1,11 @@
+{
+  "gui.tradepreset.open": "交易预设",
+  "gui.tradepreset.back": "返回",
+  "gui.tradepreset.title": "交易预设",
+  "gui.tradepreset.title_empty": "交易预设（无）",
+  "gui.tradepreset.profession": "职业：%s",
+  "gui.tradepreset.level": "--- %s 级 ---",
+  "gui.tradepreset.level_locked": "--- %s 级（未解锁）---",
+  "gui.tradepreset.search": "搜索...",
+  "gui.tradepreset.replace_hint": "点击要替换的交易槽位，替换为：%s"
+}

@@ -1,0 +1,11 @@
+{
+  "gui.tradepreset.open": "Presets",
+  "gui.tradepreset.back": "Back",
+  "gui.tradepreset.title": "Trade Presets",
+  "gui.tradepreset.title_empty": "Trade Presets (None)",
+  "gui.tradepreset.profession": "Profession: %s",
+  "gui.tradepreset.level": "--- Level %s ---",
+  "gui.tradepreset.level_locked": "--- Level %s (Locked) ---",
+  "gui.tradepreset.search": "Search...",
+  "gui.tradepreset.replace_hint": "Click a trade slot to replace with: %s"
+}

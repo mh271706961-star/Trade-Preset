@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "com.coffee.tradepreset.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "tradepreset.refmap.json",
+  "mixins": [
+    "client.MerchantMenuAccessor"
+  ],
+  "client": [
+    "client.EnchantBookForEmeraldsAccessor",
+    "client.MerchantScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
